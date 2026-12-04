@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <title>Marek Hertzler</title>
+    <style>
+      @font-face {
+        font-family: "STIX Two Text";
+        src: url("./stix-two-text.woff2") format("woff2");
+        font-style: normal;
+        font-weight: 400 700;
+        font-display: swap;
+      }
+
+      :root { color-scheme: light dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #fff;
+        color: #111827;
+        font-family: "STIX Two Text", Georgia, serif;
+        font-size: 19px;
+        letter-spacing: -0.025em;
+      }
+      main {
+        width: 100%;
+        max-width: 60ch;
+        margin: 0 auto;
+        padding: 80px 32px 32px;
+      }
+      h1 {
+        margin: 0 0 24px;
+        font-size: 30px;
+        line-height: 1.2;
+        font-weight: 600;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      p {
+        margin: 24px 0 0;
+        line-height: 1.4;
+      }
+      @media (max-width: 767px) {
+        main { padding-top: 80px; }
+        h1 { font-size: 24px; }
+      }
+      @media (prefers-color-scheme: dark) {
+        body { background: #09090b; color: #e4e4e7; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Marek Hertzler</h1>
+      <img src="./photo.jpg" alt="Marek Hertzler with friends" width="1024" height="768">
+      <p>Coming soon.</p>
+    </main>
+  </body>
+</html>
